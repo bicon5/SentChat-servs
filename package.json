@@ -1,0 +1,17 @@
+{
+  "name": "sentchat-signaling-server",
+  "version": "1.0.0",
+  "description": "WebRTC call signaling server for SentChat. Relays offer/answer/ICE candidates and call lifecycle events between two connected clients over Socket.IO. Never touches call audio (that flows peer-to-peer) and never touches chat messages or user data (that stays in Firebase).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "license": "UNLICENSED"
+}
